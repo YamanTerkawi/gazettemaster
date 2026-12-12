@@ -21,3 +21,10 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+.claude/
+.gemini/
+.mcp.json
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+boost.json
